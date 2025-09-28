@@ -64,29 +64,29 @@ export default function HomePage() {
             <div className="flex items-center gap-8">
               <Link href="/" className="flex items-center space-x-2">
                 <div className="h-8 w-8 rounded-lg bg-primary"></div>
-                <span className="font-bold text-xl">ModernShop</span>
+                <span className="font-bold text-xl">Lyhong Shop</span>
               </Link>
               <nav className="hidden md:flex items-center space-x-6">
                 <Link
-                  href="/products"
+                  href="#"
                   className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                 >
                   Products
                 </Link>
                 <Link
-                  href="/categories"
+                  href="#"
                   className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                 >
                   Categories
                 </Link>
                 <Link
-                  href="/deals"
+                  href="#"
                   className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                 >
                   Deals
                 </Link>
                 <Link
-                  href="/about"
+                  href="#"
                   className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
                 >
                   About
